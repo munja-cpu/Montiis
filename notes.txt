@@ -1,0 +1,29 @@
+page.tsx
+   ↓
+MobileDayView
+DashboardGrid
+   ↓
+DayColumn
+   ↓
+JobCard
+   ↓ (klik)
+JobModal
+
+
+
+-Stigao sam do toga da sam napravio jednu stranicu
+ gde ubacijem 'posao karticu' i kad unesem da se otvori na page.tsx
+-Namestio sam page-eve u Vscodu
+-Dodata funcionalnost dashboard meseca i nedelja.
+
+
+*** CARD ***
+-Treba odraditi da hover(Job CARD) da se cekira da je zavrsen posao.
+-Treba namestiti da adresa kad se klikne vodi na googleMaps.
+-Telefon da poziva odmah.
+
+
+
+*** Global ***
+-Namestiti foldere i componente.
+-srediti header da bude component, takodje da na telefonu header nestane i pojavi se hmb button. !!!RESENO!!!
